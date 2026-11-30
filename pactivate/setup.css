@@ -480,3 +480,84 @@
   margin: .4rem .35rem;
   font: inherit;
 }
+#partner h2 {
+  max-width: 100%;
+  font-size: clamp(2rem, 5vw, 4rem);
+  text-wrap: balance;
+}
+
+#partner .setup-grid article:nth-child(2) {
+  background: var(--yellow);
+}
+
+.partner-examples {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.partner-examples li {
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  background: var(--cream);
+}
+
+.partner-examples button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  width: 100%;
+  min-height: 100%;
+  padding: .85rem 1rem;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  color: var(--ink);
+  text-align: start;
+  cursor: pointer;
+}
+
+.partner-examples button:hover { background: #f3f5ff; }
+.partner-dialog {
+  width: min(calc(100% - 2rem), 36rem);
+  max-height: calc(100% - 2rem);
+  padding: clamp(1.15rem, 5vw, 2rem);
+  border: 3px solid var(--ink);
+  border-radius: 20px;
+  background: var(--cream);
+  color: var(--ink);
+  box-shadow: 7px 8px var(--ink);
+}
+.partner-dialog::backdrop { background: #1f29489c; }
+.partner-dialog form { text-align: end; }
+.partner-dialog button {
+  padding: .35rem .85rem;
+  border: 2px solid var(--ink);
+  border-radius: 99px;
+  background: var(--yellow);
+  color: var(--ink);
+  cursor: pointer;
+}
+.partner-dialog h3 { margin: .65rem 0 1.2rem; font-size: 1.5rem; }
+.partner-dialog h4 { margin: 1rem 0 .3rem; color: var(--green); }
+.partner-dialog p { margin: 0; }
+
+.partner-examples strong {
+  display: inline-block;
+  margin: 0 .35rem .2rem 0;
+  padding: .1rem .55rem;
+  border-radius: 7px;
+  background: var(--yellow);
+}
+
+.partner-examples li:nth-child(2) strong { background: #ffd9cd; }
+.partner-examples li:nth-child(3) strong { background: #dae2ff; }
+.partner-examples li:nth-child(4) strong { background: #dce7d5; }
+
+@media (max-width: 600px) {
+  .partner-examples { grid-template-columns: 1fr; }
+}

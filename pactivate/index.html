@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="brand.css">
   <link rel="stylesheet" href="setup.css">
   <script src="site.js" defer></script>
+  <script src="partner-dialog.js" defer></script>
   <script src="photo-carousel.js" defer></script>
 </head>
 <body>
@@ -39,7 +40,7 @@
     <section class="hero">
       <div class="hero-copy">
         <div class="hero-lock" aria-hidden="true"><i></i><b></b></div>
-        <p class="hero-tagline"><span data-copy="zh">小小的承諾，大大的改變。</span><span data-copy="en">Make a pact. Make an impact.</span></p>
+        <p class="hero-tagline"><span data-copy="zh">給自己一個承諾，啟動你的潛能。</span><span data-copy="en">Make a pact. Activate your potential.</span></p>
         <h1><span data-copy="zh">先完成，<em>再解鎖。</em></span><span data-copy="en">Do it first.<br><em>Unlock after.</em></span></h1>
         <p class="lead"><span data-copy="zh">把想滑手機的動力，變成學英文、完成重要任務的習慣。你完成今天的約定，Pactivate 就解除你自行選擇的 App 限制。</span><span data-copy="en">Turn the urge to scroll into momentum for English practice and meaningful tasks. Complete today’s pact, then unlock the apps you chose.</span></p>
         <div class="actions">
@@ -188,6 +189,46 @@
           <p><span data-copy="zh">準備中。每天讀一篇英文短文，在文章裡認識新單字。</span><span data-copy="en">In development. Read a short English article each day and meet new words in context.</span></p>
         </article>
       </div>
+    </section>
+
+    <section class="steps" id="partner" aria-labelledby="partner-title">
+      <h2 id="partner-title"><span data-copy="zh">找個夥伴，一起把習慣做下去。</span><span data-copy="en">Build the habit with a partner.</span></h2>
+      <p class="lead"><span data-copy="zh">可以邀請朋友、家人或同學當學習夥伴。像是和同事約好每天練英文，互相看看今天有沒有達標。</span><span data-copy="en">Invite a friend, family member, or classmate to be your learning partner. Make a plan to practice English with a coworker and check in on each other’s progress.</span></p>
+      <div class="setup-grid">
+        <article><h3><span data-copy="zh">雙方同意才配對</span><span data-copy="en">Pair by mutual consent</span></h3><p><span data-copy="zh">自己用或找夥伴都可以。配對後也能停止分享或解除配對。</span><span data-copy="en">Use Pactivate on your own or pair with someone. You can stop sharing or unpair at any time.</span></p></article>
+        <article><h3><span data-copy="zh">分享你選的成果</span><span data-copy="en">Share the progress you choose</span></h3><p><span data-copy="zh">經你同意後，夥伴可查看每日英文練習進度與分數、自訂任務的自行回報、連續達標天數，以及最後同步時間。</span><span data-copy="en">With your consent, partners can view daily English practice progress and scores, self-reported task completion, your streak, and the last sync time.</span></p></article>
+        <article><h3><span data-copy="zh">夥伴只有查看權限</span><span data-copy="en">Partners have view-only access</span></h3><p><span data-copy="zh">夥伴只能查看你同意分享的成果。每日目標與 App 解鎖條件由你自己設定。</span><span data-copy="en">Partners can view the results you agree to share. You set your own daily goals and app unlock rules.</span></p></article>
+      </div>
+      <ul class="partner-examples">
+        <li><button type="button" data-partner-dialog="parents" aria-haspopup="dialog"><span data-copy="zh"><strong>父母</strong> 先寫功課，再玩遊戲</span><span data-copy="en"><strong>Parents</strong> Homework before games</span><span aria-hidden="true">＋</span></button></li>
+        <li><button type="button" data-partner-dialog="couples" aria-haspopup="dialog"><span data-copy="zh"><strong>情侶</strong> 各自設定目標，互相打氣</span><span data-copy="en"><strong>Couples</strong> Different goals, shared encouragement</span><span aria-hidden="true">＋</span></button></li>
+        <li><button type="button" data-partner-dialog="spouses" aria-haspopup="dialog"><span data-copy="zh"><strong>夫妻</strong> 睡前先讀幾頁書</span><span data-copy="en"><strong>Spouses</strong> Read a few pages before bed</span><span aria-hidden="true">＋</span></button></li>
+        <li><button type="button" data-partner-dialog="coworkers" aria-haspopup="dialog"><span data-copy="zh"><strong>同事</strong> 午休先練一組英文</span><span data-copy="en"><strong>Coworkers</strong> Practice English on your lunch break</span><span aria-hidden="true">＋</span></button></li>
+      </ul>
+      <dialog class="partner-dialog" id="parents" aria-labelledby="parents-title">
+        <form method="dialog"><button type="submit" autofocus><span data-copy="zh">關閉</span><span data-copy="en">Close</span></button></form>
+        <h3 id="parents-title"><span data-copy="zh">父母｜先寫功課，再玩遊戲</span><span data-copy="en">Parents · Homework before games</span></h3>
+        <h4><span data-copy="zh">怎麼用</span><span data-copy="en">How to use it</span></h4><p><span data-copy="zh">在把第一支 iPhone 交給孩子之前，家長先在這支手機上設定 Pactivate，選擇要暫停的遊戲 App，並加入「寫完功課」等任務。交付手機時，和孩子說明約定。孩子完成後自行打勾，所有必做項目完成後，選定的 App 就會解鎖。</span><span data-copy="en">Before handing over their first iPhone, set up Pactivate on that phone, choose which games to pause, and add a task such as finishing homework. Explain the routine when you hand over the phone. Your child checks off tasks as they finish them, and the selected apps unlock once all required tasks are complete.</span></p>
+        <h4><span data-copy="zh">為什麼有幫助</span><span data-copy="en">Why it helps</span></h4><p><span data-copy="zh">讓孩子清楚知道什麼時候能玩。經孩子同意，家長可查看回報的進度，拿來聊聊今天做得怎麼樣。</span><span data-copy="en">Give your child a clear expectation of when they can play. With their consent, use shared progress to start a conversation.</span></p>
+      </dialog>
+      <dialog class="partner-dialog" id="couples" aria-labelledby="couples-title">
+        <form method="dialog"><button type="submit" autofocus><span data-copy="zh">關閉</span><span data-copy="en">Close</span></button></form>
+        <h3 id="couples-title"><span data-copy="zh">情侶｜各自設定目標，互相打氣</span><span data-copy="en">Couples · Different goals, shared encouragement</span></h3>
+        <h4><span data-copy="zh">怎麼用</span><span data-copy="en">How to use it</span></h4><p><span data-copy="zh">一個把英文測驗設成每日目標，另一個設定慢跑 20 分鐘。各自在自己的手機上選要暫停的 App，並同意分享達標紀錄。</span><span data-copy="en">One of you sets a daily English quiz and the other sets a 20-minute jog. Each chooses which apps to pause on their own phone and agrees to share their progress.</span></p>
+        <h4><span data-copy="zh">為什麼有幫助</span><span data-copy="en">Why it helps</span></h4><p><span data-copy="zh">目標可以不同，仍能一起慶祝達標。漏了一天，也有機會互相鼓勵、隔天繼續。</span><span data-copy="en">You can celebrate follow-through even when your goals differ. If you miss a day, encourage each other to pick it back up tomorrow.</span></p>
+      </dialog>
+      <dialog class="partner-dialog" id="spouses" aria-labelledby="spouses-title">
+        <form method="dialog"><button type="submit" autofocus><span data-copy="zh">關閉</span><span data-copy="en">Close</span></button></form>
+        <h3 id="spouses-title"><span data-copy="zh">夫妻｜睡前先讀幾頁書</span><span data-copy="en">Spouses · Read a few pages before bed</span></h3>
+        <h4><span data-copy="zh">怎麼用</span><span data-copy="en">How to use it</span></h4><p><span data-copy="zh">兩人各自在手機上設定睡前閱讀 20 分鐘，並選擇暫停容易一路滑下去的社群 App。讀完就自行勾選，週末一起看看各自分享的達標天數。</span><span data-copy="en">Each of you schedules 20 minutes of bedtime reading and chooses the social apps to pause. Check off reading when done and review the days you each chose to share at the end of the week.</span></p>
+        <h4><span data-copy="zh">為什麼有幫助</span><span data-copy="en">Why it helps</span></h4><p><span data-copy="zh">把睡前想做的事變成一個清楚的約定，兩人可以用同一個節奏練習。</span><span data-copy="en">Give yourselves a clear bedtime routine and a shared rhythm to practice together.</span></p>
+      </dialog>
+      <dialog class="partner-dialog" id="coworkers" aria-labelledby="coworkers-title">
+        <form method="dialog"><button type="submit" autofocus><span data-copy="zh">關閉</span><span data-copy="en">Close</span></button></form>
+        <h3 id="coworkers-title"><span data-copy="zh">同事｜午休先練一組英文</span><span data-copy="en">Coworkers · Practice English on your lunch break</span></h3>
+        <h4><span data-copy="zh">怎麼用</span><span data-copy="en">How to use it</span></h4><p><span data-copy="zh">各自設定每天完成一組英文練習，並選擇暫停會分心的 App。經同意分享後，午休時可以互看進度、交流碰到的單字。</span><span data-copy="en">Each sets a daily English practice goal and chooses distracting apps to pause. With consent, check in during lunch and talk about the words you encountered.</span></p>
+        <h4><span data-copy="zh">為什麼有幫助</span><span data-copy="en">Why it helps</span></h4><p><span data-copy="zh">把難以持續的自學排進現有日程，也讓同事之間有個自然的交流話題。</span><span data-copy="en">Fit practice into a break you already take and give yourselves something concrete to discuss.</span></p>
+      </dialog>
     </section>
 
     <section class="promise" id="promise">
