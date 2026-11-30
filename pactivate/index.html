@@ -23,6 +23,7 @@
   <link rel="stylesheet" href="setup.css">
   <script src="site.js" defer></script>
   <script src="partner-dialog.js" defer></script>
+  <script src="touch-feedback.js" defer></script>
   <script src="photo-carousel.js" defer></script>
 </head>
 <body>
@@ -42,7 +43,8 @@
         <div class="hero-lock" aria-hidden="true"><i></i><b></b></div>
         <p class="hero-tagline"><span data-copy="zh">給自己一個承諾，啟動你的潛能。</span><span data-copy="en">Make a pact. Activate your potential.</span></p>
         <h1><span data-copy="zh">先完成，<em>再解鎖。</em></span><span data-copy="en">Do it first.<br><em>Unlock after.</em></span></h1>
-        <p class="lead"><span data-copy="zh">把想滑手機的動力，變成學英文、完成重要任務的習慣。你完成今天的約定，Pactivate 就解除你自行選擇的 App 限制。</span><span data-copy="en">Turn the urge to scroll into momentum for English practice and meaningful tasks. Complete today’s pact, then unlock the apps you chose.</span></p>
+        <p class="lead"><span data-copy="zh">每天學幾個英文單字、讀例句、做測驗，再複習答錯的字。用 Pactivate 建立你的英文習慣，完成今天的學習或自訂任務後，再解鎖你選的 App。</span><span data-copy="en">Build a daily English habit with vocabulary cards, real-life examples, quizzes, and review. Finish your practice or custom tasks, then unlock the apps you chose.</span></p>
+        <p><a class="text-link" href="#daily-english"><span data-copy="zh">看一個英文學習範例</span><span data-copy="en">See a sample English lesson</span></a></p>
         <div class="actions">
           <span class="button disabled" aria-disabled="true"><span data-copy="zh">iOS 即將推出</span><span data-copy="en">Coming soon on iOS</span></span>
           <a class="text-link" href="#how"><span data-copy="zh">看看怎麼運作</span><span data-copy="en">See how it works</span></a>
@@ -129,6 +131,26 @@
         <article><span class="number">01</span><div class="step-art" aria-hidden="true"><div class="mini-panel app-picker"><div><span class="app-icon facebook">f</span><b>✓</b></div><div><span class="app-icon instagram"><i></i></span><b>✓</b></div><div><span class="app-icon pokemon-go"><i></i></span><b></b></div></div><span class="app-lock-badge"></span></div><h3><span data-copy="zh">選擇想暫停的 App</span><span data-copy="en">Choose apps to pause</span></h3><p><span data-copy="zh">你決定哪些 App 先休息。Pactivate 不會監看你的私人使用內容。</span><span data-copy="en">You decide which apps take a break. Pactivate does not watch your private activity.</span></p></article>
         <article><span class="number">02</span><div class="step-art" aria-hidden="true"><div class="mini-panel pact-list"><div><b>✓</b><span data-copy="zh">英文測驗</span><span data-copy="en">English quiz</span></div><div><b></b><span data-copy="zh">閱讀 20 分鐘</span><span data-copy="en">Read for 20 min</span></div><div><b></b><span data-copy="zh">慢步 20 分鐘</span><span data-copy="en">Walk for 20 min</span></div><div><b></b><span data-copy="zh">提臀 20 下</span><span data-copy="en">20 glute bridges</span></div><div class="mini-progress"><i></i></div></div></div><h3><span data-copy="zh">訂下今天的契約</span><span data-copy="en">Set today’s pact</span></h3><p><span data-copy="zh">使用內建英文學習、自訂任務，或兩者一起完成。</span><span data-copy="en">Use built-in English practice, custom tasks, or a mix of both.</span></p></article>
         <article><span class="number">03</span><div class="step-art" aria-hidden="true"><div class="mini-panel unlock-result"><div class="hero-lock"><i></i><b></b></div><strong><span data-copy="zh">今日已解鎖</span><span data-copy="en">Unlocked today</span> ✓</strong></div></div><h3><span data-copy="zh">完成，然後解鎖</span><span data-copy="en">Complete, then unlock</span></h3><p><span data-copy="zh">所有必做項目完成後，當天的限制自動解除。進步就是獎勵。</span><span data-copy="en">Once every required item is done, the day’s limit lifts automatically. Progress is the reward.</span></p></article>
+      </div>
+    </section>
+
+    <section class="steps english-showcase" id="daily-english" aria-labelledby="english-title">
+      <p class="eyebrow"><span data-copy="zh">每日英文 · 教材展示</span><span data-copy="en">Daily English · Sample lesson</span></p>
+      <h2 id="english-title"><span data-copy="zh">每天滑手機之前，先讓自己的英文進步一點。</span><span data-copy="en">Make a little progress in English before you scroll.</span></h2>
+      <p class="lead"><span data-copy="zh">從 GEPT 初級字彙開始。用單字卡學用法、讀生活例句，再透過測驗和錯題複習記住容易忘的字。</span><span data-copy="en">Start with GEPT Elementary vocabulary. Learn how words are used, read everyday examples, then use quizzes and review to remember the words you miss.</span></p>
+      <div class="english-grid">
+        <article><h3><span data-copy="zh">單字卡</span><span data-copy="en">Flashcard</span></h3><p class="english-word" lang="en">habit <small>noun</small></p><p><span data-copy="zh">習慣｜養成習慣</span><span data-copy="en">A regular practice · build a habit</span></p></article>
+        <article><h3><span data-copy="zh">生活例句</span><span data-copy="en">Example sentence</span></h3><p lang="en">I’m trying to <mark>build a habit</mark> of reading before bed.</p><p><span data-copy="zh">我正在試著養成睡前閱讀的習慣。</span><span data-copy="en">Notice the pattern: build a habit of + verb-ing.</span></p></article>
+        <article><h3><span data-copy="zh">每日測驗</span><span data-copy="en">Daily quiz</span></h3><p lang="en">Reading before bed is a good ____.</p><p class="english-options" lang="en"><span>habit ✓</span><span>ticket</span><span>window</span></p></article>
+        <article><h3><span data-copy="zh">錯題複習</span><span data-copy="en">Review missed answers</span></h3><p><span data-copy="zh">答錯的單字會在複習時再出現。看到「習慣」時，試著先回想英文，再用它造一句話。</span><span data-copy="en">Missed words come back for review. Try recalling the English word for a regular practice, then use it in a sentence.</span></p><p lang="en"><strong>habit</strong> · build a habit</p></article>
+      </div>
+      <div class="english-reading">
+        <h3><span data-copy="zh">每日英文文章</span><span data-copy="en">Daily English articles</span> <span class="reading-status"><span data-copy="zh">準備中</span><span data-copy="en">In development</span></span></h3>
+        <ul>
+          <li><span data-copy="zh"><strong>每日閱讀</strong>：每天讀一篇英文短文，把單字放回語境。</span><span data-copy="en"><strong>Daily reading:</strong> Read a short article and see vocabulary in context.</span></li>
+          <li><span data-copy="zh"><strong>英文朗讀</strong>：聽整篇文章的英文朗讀，跟讀練習發音與語調。</span><span data-copy="en"><strong>English narration:</strong> Listen to the full article and read along to practice pronunciation and intonation.</span></li>
+          <li><span data-copy="zh"><strong>中英對照</strong>：先讀英文，再對照繁中譯文確認理解。</span><span data-copy="en"><strong>Bilingual text:</strong> Read the English first, then check the Traditional Chinese translation.</span></li>
+        </ul>
       </div>
     </section>
 
