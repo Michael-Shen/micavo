@@ -21,10 +21,12 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="brand.css">
   <link rel="stylesheet" href="setup.css">
+  <link rel="stylesheet" href="motion.css">
   <script src="site.js" defer></script>
   <script src="partner-dialog.js" defer></script>
   <script src="touch-feedback.js" defer></script>
   <script src="photo-carousel.js" defer></script>
+  <script src="motion.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main"><span data-copy="zh">跳到主要內容</span><span data-copy="en">Skip to content</span></a>
@@ -52,27 +54,14 @@
         <p class="fine"><span data-copy="zh">使用 App 需以 Google 或 Apple 帳號登入。</span><span data-copy="en">The app requires signing in with Google or Apple.</span></p>
       </div>
 
-      <div class="phone-wrap" aria-label="Pactivate 每日契約介面示意圖">
-        <div class="phone">
-          <div class="phone-top"><span>9:41</span><span class="island"></span><span>●●●</span></div>
-          <div class="screen">
-            <div class="screen-head"><div><small><span data-copy="zh">今天的契約</span><span data-copy="en">Today’s pact</span></small><strong><span data-copy="zh">還有兩項任務</span><span data-copy="en">Two tasks to go</span></strong></div><div class="streak">🔥 6</div></div>
-            <div class="progress"><i></i></div>
-            <div class="task done"><span class="check">✓</span><div><b><span data-copy="zh">每日英文</span><span data-copy="en">Daily English</span></b><small><span data-copy="zh">10 個單字＋測驗</span><span data-copy="en">10 words + quiz</span></small></div><strong>100%</strong></div>
-            <div class="task"><span class="check empty"></span><div><b><span data-copy="zh">閱讀 20 分鐘</span><span data-copy="en">Read for 20 min</span></b><small><span data-copy="zh">自訂任務</span><span data-copy="en">Custom task</span></small></div><strong>0/1</strong></div>
-            <div class="task"><span class="check empty"></span><div><b><span data-copy="zh">慢跑 20 分鐘</span><span data-copy="en">Jog for 20 min</span></b><small><span data-copy="zh">自訂任務</span><span data-copy="en">Custom task</span></small></div><strong>0/1</strong></div>
-            <div class="locked"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg></span><div>
-            <b><span data-copy="zh">娛樂 App 暫停中</span><span data-copy="en">Entertainment apps paused</span></b>
-            <small><span data-copy="zh">完成所有任務後自動解鎖</span><span data-copy="en">Unlocks when every task is done</span></small>
-            <div class="paused-apps">
-              <span class="app-icon pokemon-go" role="img" aria-label="Pokémon GO"><i></i></span>
-              <span class="app-icon facebook" role="img" aria-label="Facebook">f</span>
-              <span class="app-icon instagram" role="img" aria-label="Instagram"><i></i></span>
-              <span class="app-icon threads" role="img" aria-label="Threads"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 7.8C19.3 4.1 16.6 2 12 2 6 2 3.5 5.9 3.5 12s2.8 10 8.6 10c4.3 0 7.4-2.2 7.4-5.5 0-3.1-2.8-4.7-6.5-4.7-3 0-4.5 1.3-4.5 3.1 0 1.6 1.3 2.5 3.2 2.5 2.8 0 4.2-2.2 4.2-5.8 0-3.4-1.5-4.8-4-4.8-1.5 0-2.6.6-3.3 1.5"/></svg></span>
-            </div>
-            </div></div>
-          </div>
-        </div>
+      <div class="hero-stage">
+        <div class="device fan fan-left"><div class="device-screen"><img src="shots/english.webp" width="780" height="1688" alt="英語分頁：今日挑戰與今天的單字"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div>
+        <div class="device fan fan-center swap-base"><div class="device-screen"><img src="shots/home-locked.webp" width="780" height="1688" alt="首頁：App 已鎖定，今日任務尚未完成"><img class="swap-top" src="shots/home-unlocked.webp" width="780" height="1688" alt=""><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div>
+        <div class="device fan fan-right"><div class="device-screen"><img src="shots/quiz-answered.webp" width="780" height="1688" alt="英文測驗：答對後顯示解說"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div>
+        <div class="float-card float-one" aria-hidden="true"><b>🔒</b><span><span data-copy="zh">7 個 App 暫停中</span><span data-copy="en">7 apps paused</span></span></div>
+        <div class="float-card float-two" aria-hidden="true"><b>✅</b><span><span data-copy="zh">答對了！</span><span data-copy="en">Correct!</span></span></div>
+        <div class="float-card float-three" aria-hidden="true"><b>🔥</b><span><span data-copy="zh">連續達標紀錄</span><span data-copy="en">Daily streak</span></span></div>
+        <p class="stage-note"><span data-copy="zh">App 畫面（示範資料）</span><span data-copy="en">App screens in Traditional Chinese, with sample data</span></p>
       </div>
     </section>
 
@@ -127,10 +116,13 @@
     <section class="steps" id="how">
       <p class="eyebrow"><span data-copy="zh">簡單、明確、每天重來</span><span data-copy="en">Simple, clear, renewed daily</span></p>
       <h2><span data-copy="zh">三步，把分心變成行動。</span><span data-copy="en">Three steps from distraction to action.</span></h2>
-      <div class="step-grid">
-        <article><span class="number">01</span><div class="step-art" aria-hidden="true"><div class="mini-panel app-picker"><div><span class="app-icon facebook">f</span><b>✓</b></div><div><span class="app-icon instagram"><i></i></span><b>✓</b></div><div><span class="app-icon pokemon-go"><i></i></span><b></b></div></div><span class="app-lock-badge"></span></div><h3><span data-copy="zh">選擇想暫停的 App</span><span data-copy="en">Choose apps to pause</span></h3><p><span data-copy="zh">你決定哪些 App 先休息。Pactivate 不會監看你的私人使用內容。</span><span data-copy="en">You decide which apps take a break. Pactivate does not watch your private activity.</span></p></article>
-        <article><span class="number">02</span><div class="step-art" aria-hidden="true"><div class="mini-panel pact-list"><div><b>✓</b><span data-copy="zh">英文測驗</span><span data-copy="en">English quiz</span></div><div><b></b><span data-copy="zh">閱讀 20 分鐘</span><span data-copy="en">Read for 20 min</span></div><div><b></b><span data-copy="zh">散步 20 分鐘</span><span data-copy="en">Walk for 20 min</span></div><div><b></b><span data-copy="zh">提臀 20 下</span><span data-copy="en">20 glute bridges</span></div><div class="mini-progress"><i></i></div></div></div><h3><span data-copy="zh">訂下今天的契約</span><span data-copy="en">Set today’s pact</span></h3><p><span data-copy="zh">使用內建英文學習、自訂任務，或兩者一起完成。</span><span data-copy="en">Use built-in English practice, custom tasks, or a mix of both.</span></p></article>
-        <article><span class="number">03</span><div class="step-art" aria-hidden="true"><div class="mini-panel unlock-result"><div class="hero-lock"><i></i><b></b></div><strong><span data-copy="zh">今日已解鎖</span><span data-copy="en">Unlocked today</span> ✓</strong></div></div><h3><span data-copy="zh">完成，然後解鎖</span><span data-copy="en">Complete, then unlock</span></h3><p><span data-copy="zh">所有必做項目都打勾後，當天的限制自動解除；每天早上 6:00 重新開始。進步就是獎勵。</span><span data-copy="en">Once every required item is checked off, the day’s limit lifts automatically. A new day starts at 6:00 a.m. Progress is the reward.</span></p></article>
+      <div class="story">
+        <div class="story-steps">
+          <article class="story-step is-active" data-step="0"><span class="number">01</span><div class="step-art" aria-hidden="true"><div class="mini-panel app-picker"><div><span class="app-icon facebook">f</span><b>✓</b></div><div><span class="app-icon instagram"><i></i></span><b>✓</b></div><div><span class="app-icon pokemon-go"><i></i></span><b></b></div></div><span class="app-lock-badge"></span></div><h3><span data-copy="zh">選擇想暫停的 App</span><span data-copy="en">Choose apps to pause</span></h3><p><span data-copy="zh">你決定哪些 App 先休息。Pactivate 不會監看你的私人使用內容。</span><span data-copy="en">You decide which apps take a break. Pactivate does not watch your private activity.</span></p><div class="device story-inline"><div class="device-screen"><img src="shots/home-locked.webp" width="780" height="1688" alt="首頁：已選的 App 鎖定中" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div></article>
+          <article class="story-step" data-step="1"><span class="number">02</span><div class="step-art" aria-hidden="true"><div class="mini-panel pact-list"><div><b>✓</b><span data-copy="zh">英文測驗</span><span data-copy="en">English quiz</span></div><div><b></b><span data-copy="zh">閱讀 20 分鐘</span><span data-copy="en">Read for 20 min</span></div><div><b></b><span data-copy="zh">散步 20 分鐘</span><span data-copy="en">Walk for 20 min</span></div><div><b></b><span data-copy="zh">提臀 20 下</span><span data-copy="en">20 glute bridges</span></div><div class="mini-progress"><i></i></div></div></div><h3><span data-copy="zh">訂下今天的契約</span><span data-copy="en">Set today’s pact</span></h3><p><span data-copy="zh">使用內建英文學習、自訂任務，或兩者一起完成。</span><span data-copy="en">Use built-in English practice, custom tasks, or a mix of both.</span></p><div class="device story-inline"><div class="device-screen"><img src="shots/quiz-answered.webp" width="780" height="1688" alt="完成每日英文測驗" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div></article>
+          <article class="story-step" data-step="2"><span class="number">03</span><div class="step-art" aria-hidden="true"><div class="mini-panel unlock-result"><div class="hero-lock"><i></i><b></b></div><strong><span data-copy="zh">今日已解鎖</span><span data-copy="en">Unlocked today</span> ✓</strong></div></div><h3><span data-copy="zh">完成，然後解鎖</span><span data-copy="en">Complete, then unlock</span></h3><p><span data-copy="zh">所有必做項目都打勾後，當天的限制自動解除；每天早上 6:00 重新開始。進步就是獎勵。</span><span data-copy="en">Once every required item is checked off, the day’s limit lifts automatically. A new day starts at 6:00 a.m. Progress is the reward.</span></p><div class="device story-inline"><div class="device-screen"><img src="shots/home-unlocked.webp" width="780" height="1688" alt="首頁：今日已解鎖" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div></article>
+        </div>
+        <div class="story-phone" aria-hidden="true"><div class="device"><div class="device-screen"><img class="is-active" data-screen="0" src="shots/home-locked.webp" width="780" height="1688" alt="" loading="lazy"><img class="" data-screen="1" src="shots/quiz-answered.webp" width="780" height="1688" alt="" loading="lazy"><img class="" data-screen="2" src="shots/home-unlocked.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status"><b>9:41</b><i></i><em></em></div></div></div></div>
       </div>
     </section>
 
@@ -138,11 +130,11 @@
       <p class="eyebrow"><span data-copy="zh">每日英文 · 教材展示</span><span data-copy="en">Daily English · Sample lesson</span></p>
       <h2 id="english-title"><span data-copy="zh">每天滑手機之前，先讓自己的英文進步一點。</span><span data-copy="en">Make a little progress in English before you scroll.</span></h2>
       <p class="lead"><span data-copy="zh">從 GEPT 初級字彙開始。用單字卡學用法、讀生活例句，再透過測驗和錯題複習記住容易忘的字。</span><span data-copy="en">Start with GEPT Elementary vocabulary. Learn how words are used, read everyday examples, then use quizzes and review to remember the words you miss.</span></p>
-      <div class="english-grid">
-        <article><h3><span data-copy="zh">單字卡</span><span data-copy="en">Flashcard</span></h3><p class="english-word" lang="en">habit <small>noun</small></p><p><span data-copy="zh">習慣｜養成習慣</span><span data-copy="en">A regular practice · build a habit</span></p></article>
-        <article><h3><span data-copy="zh">生活例句</span><span data-copy="en">Example sentence</span></h3><p lang="en">I’m trying to <mark>build a habit</mark> of reading before bed.</p><p><span data-copy="zh">我正在試著養成睡前閱讀的習慣。</span><span data-copy="en">Notice the pattern: build a habit of + verb-ing.</span></p></article>
-        <article><h3><span data-copy="zh">每日測驗</span><span data-copy="en">Daily quiz</span></h3><p lang="en">Reading before bed is a good ____.</p><p class="english-options" lang="en"><span>habit ✓</span><span>ticket</span><span>window</span></p></article>
-        <article><h3><span data-copy="zh">錯題複習</span><span data-copy="en">Review missed answers</span></h3><p><span data-copy="zh">答錯的單字會在複習時再出現。看到「習慣」時，試著先回想英文，再用它造一句話。</span><span data-copy="en">Missed words come back for review. Try recalling the English word for a regular practice, then use it in a sentence.</span></p><p lang="en"><strong>habit</strong> · build a habit</p></article>
+      <div class="shot-row">
+        <figure><div class="device "><div class="device-screen"><img src="shots/english.webp" width="780" height="1688" alt="英語分頁" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><figcaption><h3><span data-copy="zh">今天的挑戰</span><span data-copy="en">Today’s challenge</span></h3><p><span data-copy="zh">從 GEPT 初級字彙開始，每天一組單字。</span><span data-copy="en">Start with GEPT Elementary vocabulary, one set a day.</span></p></figcaption></figure>
+        <figure><div class="device "><div class="device-screen"><img src="shots/word.webp" width="780" height="1688" alt="habit 的單字頁" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><figcaption><h3><span data-copy="zh">單字與生活例句</span><span data-copy="en">Words in real sentences</span></h3><p><span data-copy="zh">看例句、常見搭配和容易犯的錯。</span><span data-copy="en">Examples, common collocations and typical mistakes.</span></p></figcaption></figure>
+        <figure><div class="device "><div class="device-screen"><img src="shots/quiz.webp" width="780" height="1688" alt="測驗題目" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><figcaption><h3><span data-copy="zh">每日測驗</span><span data-copy="en">Daily quiz</span></h3><p><span data-copy="zh">通過測驗，才能勾選今天的英語學習。</span><span data-copy="en">Pass the quiz to check off today’s English.</span></p></figcaption></figure>
+        <figure><div class="device "><div class="device-screen"><img src="shots/quiz-answered.webp" width="780" height="1688" alt="答題後的解說" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><figcaption><h3><span data-copy="zh">馬上看解說</span><span data-copy="en">Instant explanation</span></h3><p><span data-copy="zh">答完立刻知道原因，答錯的題目可以再複習。</span><span data-copy="en">See why right away, and review the ones you miss.</span></p></figcaption></figure>
       </div>
       <div class="english-reading">
         <h3><span data-copy="zh">每日英文文章</span><span data-copy="en">Daily English articles</span> <span class="reading-status"><span data-copy="zh">準備中</span><span data-copy="en">In development</span></span></h3>
@@ -214,8 +206,13 @@
     </section>
 
     <section class="steps" id="partner" aria-labelledby="partner-title">
+      <div class="partner-top">
+        <div>
       <h2 id="partner-title"><span data-copy="zh">找個夥伴，一起把習慣做下去。</span><span data-copy="en">Build the habit with a partner.</span></h2>
       <p class="lead"><span data-copy="zh">可以邀請朋友、家人或同事當學習夥伴。像是和同事約好每天練英文，互相看看今天有沒有達標。</span><span data-copy="en">Invite a friend, family member, or coworker to be your learning partner. Make a plan to practice English together and check in on each other’s progress.</span></p><p class="fine"><span data-copy="zh">夥伴功能開發中，尚未開放，測試階段僅限滿 18 歲。每個帳號目前最多查看一人、分享給一人；配對是單向的，想互相看需各配對一次。</span><span data-copy="en">Partner features are in development and not yet available; testing is limited to people aged 18 or older. For now one account can view one person and share with one person. A pairing goes one way, so to see each other you pair twice.</span></p>
+        </div>
+        <figure><div class="device tilt"><div class="device-screen"><img src="shots/partner.webp" width="780" height="1688" alt="夥伴分頁：查看對方今天的進度" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><figcaption><span data-copy="zh">開發中畫面（示範資料）</span><span data-copy="en">In development, shown with sample data</span></figcaption></figure>
+      </div>
       <div class="setup-grid">
         <article><h3><span data-copy="zh">雙方同意才配對</span><span data-copy="en">Pair by mutual consent</span></h3><p><span data-copy="zh">自己用或找夥伴都可以。配對後也能停止分享任務名稱，或解除配對。</span><span data-copy="en">Use Pactivate on your own or pair with someone. You can stop sharing task names or unpair at any time.</span></p></article>
         <article><h3><span data-copy="zh">分享你選的成果</span><span data-copy="en">Share the progress you choose</span></h3><p><span data-copy="zh">經你同意後，夥伴可查看每日英文練習進度與分數、自訂任務的自行回報、連續達標天數，以及最後同步時間。</span><span data-copy="en">With your consent, partners can view daily English practice progress and scores, self-reported task completion, your streak, and the last sync time.</span></p></article>
@@ -261,6 +258,8 @@
         <li><span>✓</span><div><b><span data-copy="zh">支援，不是強制控制</span><span data-copy="en">Support, not coercive control</span></b><p><span data-copy="zh">Pactivate 是自主學習與專注工具，不取代 Apple 原生家長控制。</span><span data-copy="en">Pactivate supports self-directed learning and focus; it does not replace Apple parental controls.</span></p></div></li>
       </ul>
     </section>
+
+    <section class="ribbon" aria-label="App 畫面 · App screens"><div class="ribbon-track"><div class="ribbon-group"><div class="device "><div class="device-screen"><img src="shots/home-locked.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><div class="device "><div class="device-screen"><img src="shots/english.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><div class="device "><div class="device-screen"><img src="shots/word.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><div class="device "><div class="device-screen"><img src="shots/quiz.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><div class="device "><div class="device-screen"><img src="shots/quiz-answered.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><div class="device "><div class="device-screen"><img src="shots/home-unlocked.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div></div><div class="ribbon-group" aria-hidden="true"><div class="device "><div class="device-screen"><img src="shots/home-locked.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><div class="device "><div class="device-screen"><img src="shots/english.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><div class="device "><div class="device-screen"><img src="shots/word.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><div class="device "><div class="device-screen"><img src="shots/quiz.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><div class="device "><div class="device-screen"><img src="shots/quiz-answered.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div><div class="device "><div class="device-screen"><img src="shots/home-unlocked.webp" width="780" height="1688" alt="" loading="lazy"><div class="device-status" aria-hidden="true"><b>9:41</b><i></i><em></em></div></div></div></div></div></section>
 
     <section class="closing"><span class="spark">✦</span><h2><span data-copy="zh">今天想解鎖什麼？<br><em>先完成一件重要的事。</em></span><span data-copy="en">What do you want to unlock today?<br><em>Start with one thing that matters.</em></span></h2><p><span data-copy="zh">Pactivate for iPhone，正在準備中。</span><span data-copy="en">Pactivate for iPhone is on the way.</span></p><span class="button disabled"><span data-copy="zh">即將推出</span><span data-copy="en">Coming soon</span></span></section>
     <section class="share-panel" aria-labelledby="share-title">
