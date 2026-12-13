@@ -1,14 +1,27 @@
 (() => {
   const root = document.documentElement;
   const button = document.querySelector('[data-lang-toggle]');
-  const stored = localStorage.getItem('pactivate-lang');
-  const initial = stored || (navigator.language.startsWith('zh') ? 'zh' : 'en');
-  const apply = (lang) => {
+  // Pages without Japanese, such as the legal ones, show English instead.
+  const hasJapanese = !!document.querySelector('[data-copy="ja"]');
+  const order = hasJapanese ? ['zh', 'en', 'ja'] : ['zh', 'en'];
+  const names = { zh: '中文', en: 'EN', ja: '日本語' };
+  const tags = { zh: 'zh-Hant', en: 'en', ja: 'ja' };
+  const images = [...document.querySelectorAll('img[src^="shots/"]')];
+  images.forEach((img) => { img.dataset.shot = img.getAttribute('src').slice('shots/'.length); });
+  const browser = navigator.language.slice(0, 2);
+  let chosen = localStorage.getItem('pactivate-lang') || (browser in names ? browser : 'en');
+  const apply = () => {
+    const lang = order.includes(chosen) ? chosen : 'en';
     root.dataset.lang = lang;
-    root.lang = lang === 'zh' ? 'zh-Hant' : 'en';
-    if (button) button.textContent = lang === 'zh' ? 'EN' : '中文';
-    localStorage.setItem('pactivate-lang', lang);
+    root.lang = tags[lang];
+    images.forEach((img) => { img.src = `shots/${lang === 'zh' ? '' : `${lang}/`}${img.dataset.shot}`; });
+    // The button names the language it switches to.
+    if (button) button.textContent = names[order[(order.indexOf(lang) + 1) % order.length]];
   };
-  apply(initial);
-  button?.addEventListener('click', () => apply(root.dataset.lang === 'zh' ? 'en' : 'zh'));
+  apply();
+  button?.addEventListener('click', () => {
+    chosen = order[(order.indexOf(root.dataset.lang) + 1) % order.length];
+    localStorage.setItem('pactivate-lang', chosen);
+    apply();
+  });
 })();

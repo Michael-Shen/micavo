@@ -1,0 +1,36 @@
+/* Follows the app's 2026-12 look: its brand face and tinted blocks. */
+@font-face { font-family: Fredoka; src: url(assets/Fredoka.ttf) format("truetype"); font-weight: 300 700; font-display: swap; }
+.brand { font-family: Fredoka, "PingFang TC", system-ui, sans-serif; font-weight: 600; letter-spacing: 0; font-size: 1.35rem; }
+
+.audience-grid > article:nth-child(1), .setup-grid > article:nth-child(1) { background: linear-gradient(150deg, #ffd9cc, #fff0b8); }
+.audience-grid > article:nth-child(2), .setup-grid > article:nth-child(2) { background: linear-gradient(150deg, #d6e8ff, #e6e0ff); }
+.audience-grid > article:nth-child(3), .setup-grid > article:nth-child(3),
+.setup-grid > article.combined { background: linear-gradient(150deg, #c9f0da, #edf8d6); }
+.course-preview { background: linear-gradient(150deg, #fff3ae, #ffd9cc); }
+
+/* The daily English block takes the blue of the app's English tab. */
+.english-showcase { background: #cbe6ff; border-radius: 40px; margin-block: 2rem; padding-block: 90px; }
+
+.soft-art { display: block; width: min(100%, 420px); height: auto; margin: 1.5rem 0 0; border: 3px solid var(--ink); border-radius: 22px; box-shadow: 6px 7px 0 var(--ink); }
+
+.family { max-width: calc(var(--max) - 56px); margin: 40px auto 100px; padding: clamp(1.5rem, 4vw, 3rem); display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; background: linear-gradient(140deg, #f3e8ff, #ffe4f3); border: 3px solid var(--ink); border-radius: 30px; box-shadow: 9px 10px 0 var(--ink); }
+.family img { width: 100%; height: auto; border: 3px solid var(--ink); border-radius: 22px; }
+.family h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.2; font-weight: 900; }
+.family .eyebrow { color: #6b21a8; }
+.family ul { list-style: none; margin: 1.25rem 0 0; padding: 0; }
+.family li { padding: .35rem 0; font-weight: 800; }
+.family li::before { content: "✓"; display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; margin-right: .6rem; border-radius: 50%; background: #6b21a8; color: #fff; font-size: .8rem; }
+
+@media (max-width: 800px) {
+  .family { grid-template-columns: 1fr; margin: 20px 20px 70px; }
+  .english-showcase { border-radius: 26px; margin-inline: 10px; padding-block: 60px; }
+}
+
+/* Japanese, beside the two languages the other sheets know. */
+[data-copy="ja"] { display: none; }
+html[data-lang="ja"] [data-copy="zh"], html[data-lang="ja"] [data-copy="en"] { display: none; }
+html[data-lang="ja"] [data-copy="ja"] { display: initial; }
+html[data-lang="ja"] body, html[data-lang="ja"] .hero h1, html[data-lang="ja"] .steps h2, html[data-lang="ja"] .promise h2, html[data-lang="ja"] .closing h2, html[data-lang="ja"] .statement p { font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; }
+html[data-lang="ja"] .hero h1 { font-size: clamp(3rem, 5.5vw, 5rem); line-height: 1.15; }
+@media (max-width: 480px) { html[data-lang="ja"] .hero h1 { font-size: 2.5rem; } }
+.family h2 { text-wrap: balance; }
