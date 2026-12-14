@@ -34,3 +34,21 @@ html[data-lang="ja"] body, html[data-lang="ja"] .hero h1, html[data-lang="ja"] .
 html[data-lang="ja"] .hero h1 { font-size: clamp(3rem, 5.5vw, 5rem); line-height: 1.15; }
 @media (max-width: 480px) { html[data-lang="ja"] .hero h1 { font-size: 2.5rem; } }
 .family h2 { text-wrap: balance; }
+
+.plans { max-width: calc(var(--max) - 56px); margin: 0 auto 80px; }
+.plans h2 { margin: 0 0 1.75rem; text-align: center; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.25; font-weight: 900; text-wrap: balance; }
+.plan-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.plan { padding: clamp(1.5rem, 3vw, 2.25rem); border: 3px solid var(--ink); border-radius: 26px; box-shadow: 8px 9px 0 var(--ink); background: linear-gradient(140deg, #d8f3e3, #e6f1ff); }
+.plan-pro { background: linear-gradient(140deg, #fff3ae, #ffd9c7); }
+.plan h3 { margin: 0; font-size: 1.5rem; }
+.plan .price { margin: .75rem 0 0; font-weight: 800; }
+.plan .price b { font-size: 2.6rem; }
+.plan .price small { display: block; font-size: .95rem; }
+.plan .price-alt { margin: .25rem 0 0; color: var(--muted); font-weight: 700; }
+.plan ul { list-style: none; margin: 1.25rem 0 0; padding: 0; }
+.plan li { position: relative; padding: .35rem 0 .35rem 2rem; font-weight: 700; }
+.plan li::before { content: "✓"; position: absolute; left: 0; top: .45rem; width: 1.35rem; height: 1.35rem; display: grid; place-items: center; border-radius: 50%; background: var(--ink); color: #fff; font-size: .75rem; }
+.plan-note { margin: 1.5rem 0 0; text-align: center; color: var(--muted); font-size: .9rem; }
+@media (max-width: 800px) { .plans { margin: 0 20px 70px; } .plan-grid { grid-template-columns: 1fr; } }
+html[data-lang="ja"] .plans h2 { font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; }
+@media (min-width: 801px) { .plans, .family { width: calc(100% - 56px); } }
