@@ -2,8 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://micavo.app/pactivate/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
+<!-- pactivate-blog:start -->
+  <url>
+    <loc>https://micavo.app/pactivate/blog/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://micavo.app/pactivate/blog/gept-for-kids/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://micavo.app/pactivate/blog/first-smartphone/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://micavo.app/pactivate/blog/iphone-app-blocker/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://micavo.app/pactivate/blog/gept-elementary-vocabulary/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://micavo.app/pactivate/blog/daily-english-vocabulary/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://micavo.app/pactivate/blog/homework-before-phone/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+<!-- pactivate-blog:end -->
   <url>
     <loc>https://micavo.app/</loc>
     <lastmod>2026-10-23</lastmod>
