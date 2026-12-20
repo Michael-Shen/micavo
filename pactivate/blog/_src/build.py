@@ -77,6 +77,8 @@ def shell(title, description, url, og_type, image, body, jsonld):
   <link rel="stylesheet" href="/pactivate/brand.css">
   <link rel="stylesheet" href="/pactivate/blog/blog.css">
   <script type="application/ld+json">{ld}</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PF5PE9BXFT"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-PF5PE9BXFT');</script>
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
