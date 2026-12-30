@@ -92,8 +92,11 @@ a.card:hover { transform:translateY(-3px); border-color:var(--ink); }
 .chips li { padding:6px 12px; border-radius:999px; background:var(--accent-soft); font-size:13.5px; font-weight:700; }
 
 .plist { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
-.plist a { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px; text-decoration:none; transition:transform .15s ease; display:flex; flex-direction:column; gap:2px; }
-.plist a:hover { transform:translateY(-3px); border-color:var(--ink); }
+.plist .pactivate-card, .plist > a { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px; text-decoration:none; transition:transform .15s ease; display:flex; flex-direction:column; gap:2px; }
+.plist .pactivate-card a { text-decoration:none; }
+.plist .pactivate-card a:hover { text-decoration:underline; }
+.pactivate-card small { display:block; }
+.plist .pactivate-card:hover, .plist > a:hover { transform:translateY(-3px); border-color:var(--ink); }
 .plist b { font-size:18px; }
 .plist small { color:var(--muted); margin-bottom:8px; }
 .plist .badge { margin-top:auto; }
